@@ -1,6 +1,16 @@
+## Badges
+
+[![make.fun bounty](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
+![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/SeemVakFir/best-soccer-game/rank.svg)
+
+![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/SeemVakFir/best-soccer-game/reward.svg)
+
+[View the bounty on make.fun](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
 # Derby Warung Kopi
 
-Futsal kampung 5 lawan 5 di lapangan pinggir warung. **Warung Senja** (merah) vs **Gang Bakso** (biru), 2 menit, wasitnya Pak RT, penontonnya satu RT, kucing orennya satu.
+Futsal kampung 5 lawan 5 di lapangan pinggir warung. **Warung Senja** (merah) vs **Gang Bakso** (biru), diiringi komentar "Warung FM" dan sorakan penonton.
 
 ## Main
 
