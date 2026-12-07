@@ -10,7 +10,7 @@
 
 # Derby Warung Kopi
 
-Futsal kampung 5 lawan 5 di lapangan pinggir warung. **Warung Senja** (merah) vs **Gang Bakso** (biru), diiringi komentar "Warung FM" dan sorakan penonton.
+Futsal kampung 5 lawan 5 di lapangan pinggir warung. **Warung Senja** (merah) vs **Gang Bakso** (biru), 2 menit, wasitnya Pak RT, penontonnya satu RT, kucing orennya satu.
 
 ## Main
 
